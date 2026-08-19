@@ -1,0 +1,303 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('../fonts/icomoon.eot?hu9ymo');
+  src:  url('../fonts/icomoon.eot?hu9ymo#iefix') format('embedded-opentype'),
+    url('../fonts/icomoon.ttf?hu9ymo') format('truetype'),
+    url('../fonts/icomoon.woff?hu9ymo') format('woff'),
+    url('../fonts/icomoon.svg?hu9ymo#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-feedback:before {
+  content: "\e900";
+}
+.icon-right-arrow:before {
+  content: "\e901";
+}
+.icon-check:before {
+  content: "\e902";
+}
+.icon-close:before {
+  content: "\e903";
+}
+.icon-tropical-leaves:before {
+  content: "\e904";
+}
+.icon-check-mark:before {
+  content: "\e905";
+}
+.icon-calender:before {
+  content: "\e906";
+}
+.icon-place:before {
+  content: "\e907";
+}
+.icon-zoom-in:before {
+  content: "\e908";
+}
+.icon-time-call:before {
+  content: "\e909";
+}
+.icon-email:before {
+  content: "\e90a";
+}
+.icon-clock:before {
+  content: "\e90b";
+}
+.icon-instagram:before {
+  content: "\e90c";
+}
+.icon-twitter:before {
+  content: "\e90d";
+}
+.icon-youtube:before {
+  content: "\e90e";
+}
+.icon-leaf:before {
+  content: "\e90f";
+}
+.icon-clock-1:before {
+  content: "\e910";
+}
+.icon-eco-house:before {
+  content: "\e911";
+}
+.icon-flower:before {
+  content: "\e912";
+}
+.icon-user:before {
+  content: "\e913";
+}
+.icon-close-1:before {
+  content: "\e914";
+}
+.icon-plus:before {
+  content: "\e915";
+}
+.icon-language:before {
+  content: "\e916";
+}
+.icon-facebook-app-symbol:before {
+  content: "\e917";
+}
+.icon-right:before {
+  content: "\e918";
+}
+.icon-menu .path1:before {
+  content: "\e919";
+}
+.icon-menu .path2:before {
+  content: "\e91a";
+}
+.icon-menu .path3:before {
+  content: "\e91b";
+}
+.icon-menu .path4:before {
+  content: "\e91c";
+}
+.icon-spiral:before {
+  content: "\e91d";
+}
+.icon-star-1:before {
+  content: "\e91e";
+}
+.icon-phone-call:before {
+  content: "\e91f";
+}
+.icon-star:before {
+  content: "\e920";
+}
+.icon-thigh:before {
+  content: "\e921";
+}
+.icon-sun:before {
+  content: "\e922";
+}
+.icon-massage:before {
+  content: "\e923";
+}
+.icon-spine:before {
+  content: "\e924";
+}
+.icon-right-1:before {
+  content: "\e925";
+}
+.icon-insurance:before {
+  content: "\e926";
+}
+.icon-appointment:before {
+  content: "\e927";
+}
+.icon-gps:before {
+  content: "\e928";
+}
+.icon-therapist:before {
+  content: "\e929";
+}
+.icon-pilates:before {
+  content: "\e92a";
+}
+.icon-electrotherapy:before {
+  content: "\e92b";
+}
+.icon-zoom-in-1:before {
+  content: "\e92c";
+}
+.icon-down:before {
+  content: "\e92d";
+}
+.icon-folder:before {
+  content: "\e92e";
+}
+.icon-healthcare:before {
+  content: "\e92f";
+}
+.icon-location:before {
+  content: "\e930";
+}
+.icon-lungs:before {
+  content: "\e931";
+}
+.icon-asterisk:before {
+  content: "\e932";
+}
+.icon-success .path1:before {
+  content: "\e933";
+}
+.icon-success .path2:before {
+  content: "\e934";
+}
+.icon-success .path3:before {
+  content: "\e935";
+}
+.icon-warming-up:before {
+  content: "\e936";
+}
+.icon-stress:before {
+  content: "\e937";
+}
+.icon-chiropractic-1:before {
+  content: "\e938";
+}
+.icon-world-map:before {
+  content: "\e939";
+}
+.icon-accident:before {
+  content: "\e93a";
+}
+.icon-play:before {
+  content: "\e93b";
+}
+.icon-jump:before {
+  content: "\e93c";
+}
+.icon-google .path1:before {
+  content: "\e93d";
+}
+.icon-google .path2:before {
+  content: "\e93e";
+}
+.icon-google .path3:before {
+  content: "\e93f";
+}
+.icon-google .path4:before {
+  content: "\e940";
+}
+.icon-google .path5:before {
+  content: "\e941";
+}
+.icon-google .path6:before {
+  content: "\e942";
+}
+.icon-chiropractic:before {
+  content: "\e943";
+}
+.icon-mail:before {
+  content: "\e944";
+}
+.icon-edit:before {
+  content: "\e945";
+}
+.icon-quote:before {
+  content: "\e946";
+}
+.icon-email-1:before {
+  content: "\e947";
+}
+.icon-award-symbol:before {
+  content: "\e948";
+}
+.icon-check-1:before {
+  content: "\e949";
+}
+.icon-right-arrow-1:before {
+  content: "\e94a";
+}
+.icon-heart:before {
+  content: "\e94b";
+}
+.icon-stress-management:before {
+  content: "\e94c";
+}
+.icon-certified:before {
+  content: "\e94d";
+}
+.icon-hypnosis:before {
+  content: "\e94e";
+}
+.icon-template .path1:before {
+  content: "\e94f";
+}
+.icon-template .path2:before {
+  content: "\e950";
+}
+.icon-template .path3:before {
+  content: "\e951";
+}
+.icon-template .path4:before {
+  content: "\e952";
+}
+.icon-pdf:before {
+  content: "\e953";
+}
+.icon-timer:before {
+  content: "\e954";
+}
+.icon-shape:before {
+  content: "\e955";
+}
+.icon-physical-therapy:before {
+  content: "\e956";
+}
+.icon-consulting:before {
+  content: "\e957";
+}
+.icon-muscles:before {
+  content: "\e958";
+}
+.icon-download:before {
+  content: "\e959";
+}
+.icon-check-2:before {
+  content: "\e95a";
+}
+.icon-search:before {
+  content: "\e95b";
+}
